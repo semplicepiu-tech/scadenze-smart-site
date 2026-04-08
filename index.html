@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scadenze Smart</title>
+  <meta name="description" content="Scadenze Smart: app per gestire scadenze, rinnovi e promemoria in modo semplice e chiaro." />
+  <style>
+    :root{--bg:#161022;--panel:#23173A;--panel-2:#2F2348;--stroke:#3A2A57;--text:#F8F5FF;--muted:#D7CDEE;--primary:#7A50F2;--accent:#E54892;--soft:#EB7CFA}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#161022 0%,#1B1230 100%);color:var(--text);line-height:1.6}
+    .wrap{max-width:980px;margin:0 auto;padding:0 18px 36px}
+    .nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(10px);background:rgba(22,16,34,.9);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav-inner{max-width:980px;margin:0 auto;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .brand{font-size:28px;font-weight:800;color:#fff}.brand span{color:var(--accent)}
+    .menu{display:flex;gap:10px;flex-wrap:wrap}.menu a{color:var(--muted);text-decoration:none;padding:10px 14px;border-radius:999px;border:1px solid transparent;transition:.2s ease;font-size:14px}.menu a:hover{color:#fff;border-color:rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+    .hero{margin:22px 0 18px;padding:30px 24px;border-radius:28px;background:linear-gradient(90deg,var(--primary),var(--accent));color:#fff;box-shadow:0 12px 40px rgba(0,0,0,.18)}
+    .hero h1{margin:0 0 10px;font-size:40px;line-height:1.1}.hero p{margin:0;max-width:760px;font-size:17px;color:#FDFBFF}
+    .hero-actions{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 18px;border-radius:16px;text-decoration:none;font-weight:700}.btn-primary{background:#fff;color:var(--primary)}.btn-secondary{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.25)}
+    .section{margin-top:18px;background:var(--panel);border:1px solid var(--stroke);border-radius:24px;padding:22px 18px}.section h2{margin:0 0 12px;font-size:28px;line-height:1.2;color:#fff}.lead{color:var(--muted);margin-top:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .card,.policy-box{background:var(--panel-2);border:1px solid var(--stroke);border-radius:20px;padding:16px}.card h3,.policy-box h3{margin:0 0 8px;font-size:18px;color:#fff}.card p,.policy-box p{margin:0;color:var(--muted);font-size:15px}.policy-box{margin-top:12px}
+    .contact{margin-top:14px;padding:16px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)} .contact a{color:var(--soft);text-decoration:none}
+    .footer{margin-top:18px;text-align:center;color:#BFAFDC;font-size:13px;padding-bottom:6px}
+    @media (max-width:720px){.hero h1{font-size:32px}.grid{grid-template-columns:1fr}.nav-inner{align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Scadenze <span>Smart</span></div>
+      <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#funziona">Come funziona</a>
+        <a href="#privacy">Privacy Policy</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <section class="hero" id="home">
+      <h1>Gestisci scadenze e promemoria con semplicità</h1>
+      <p>Scadenze Smart ti aiuta a tenere sotto controllo rinnovi, bollette, documenti, appuntamenti e tutte le scadenze importanti in un’unica app chiara e ordinata.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#privacy">Leggi la Privacy Policy</a>
+        <a class="btn btn-secondary" href="#funziona">Scopri come funziona</a>
+      </div>
+    </section>
+
+    <section class="section" id="funziona">
+      <h2>Come funziona</h2>
+      <p class="lead">L’app è pensata per essere semplice fin dal primo utilizzo.</p>
+      <div class="grid">
+        <div class="card"><h3>1. Aggiungi una scadenza</h3><p>Inserisci titolo, categoria, data, note ed eventuale ricorrenza.</p></div>
+        <div class="card"><h3>2. Controlla la dashboard</h3><p>Visualizza subito scadenze attive, urgenti, in arrivo o completate.</p></div>
+        <div class="card"><h3>3. Attiva i promemoria</h3><p>Abilita le notifiche locali sul dispositivo per non dimenticare nulla.</p></div>
+        <div class="card"><h3>4. Esporta i tuoi dati</h3><p>Puoi creare un backup JSON o un file CSV da conservare o condividere.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="lead">Ultimo aggiornamento: 8 aprile 2026</p>
+      <div class="policy-box"><h3>1. Dati raccolti</h3><p>Scadenze Smart salva i dati inseriti direttamente dall’utente, come titolo, categoria, data di scadenza, note, stato e ricorrenza.</p></div>
+      <div class="policy-box"><h3>2. Dove vengono salvati i dati</h3><p>I dati vengono salvati localmente sul dispositivo. In questa versione dell’app non vengono inviati automaticamente a server esterni.</p></div>
+      <div class="policy-box"><h3>3. Notifiche</h3><p>Se l’utente abilita le notifiche, l’app utilizza notifiche locali per ricordare le scadenze salvate. Le notifiche possono essere disattivate in qualsiasi momento dalle impostazioni del dispositivo.</p></div>
+      <div class="policy-box"><h3>4. Backup ed esportazione</h3><p>L’utente può esportare i propri dati in formato JSON o CSV. I file esportati vengono creati sul dispositivo e restano sotto il controllo dell’utente.</p></div>
+      <div class="policy-box"><h3>5. Condivisione dei dati</h3><p>Scadenze Smart non vende né condivide automaticamente i dati degli utenti con terze parti, salvo eventuali azioni richieste direttamente dall’utente, come l’esportazione o la condivisione di un file.</p></div>
+      <div class="policy-box"><h3>6. Controllo dei dati</h3><p>L’utente può modificare, eliminare o cancellare tutte le scadenze salvate localmente in qualsiasi momento tramite le funzioni disponibili nell’app.</p></div>
+      <div class="policy-box"><h3>7. Contatti</h3><p>Per domande sulla privacy o sul funzionamento dell’app puoi scrivere a:<br><strong>semplicepiu@gmail.com</strong></p></div>
+      <div class="policy-box"><h3>8. Modifiche a questa informativa</h3><p>Questa informativa può essere aggiornata nel tempo per riflettere eventuali cambiamenti dell’app o degli obblighi normativi.</p></div>
+      <div class="contact"><strong>Supporto:</strong> <a href="mailto:semplicepiu@gmail.com">semplicepiu@gmail.com</a></div>
+    </section>
+
+    <div class="footer">© 2026 Scadenze Smart</div>
+  </div>
+</body>
+</html>
